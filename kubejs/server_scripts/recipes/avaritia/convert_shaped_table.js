@@ -1,4 +1,4 @@
-﻿ServerEvents.recipes(event => {
+ServerEvents.recipes(event => {
     event.remove({ type: 'avaritia:shaped_table' })
     event.remove({ type: 'avaritia:sculk_crafting_table' })
     
@@ -3106,5 +3106,6 @@
         result: { id: "avaritia:neutron_compressor" },
         show_notification: false
     })
+
 })
 

@@ -2,11 +2,12 @@
   "type": "botania:elven_trade",
   "ingredients": [
     {
-      "tag": "c:gems/mana_diamond"
+      "tag": "botania:mana_diamond_gems"
     }
   ],
   "output": [
     {
+      "count": 1,
       "id": "botania:dragonstone"
     }
   ]

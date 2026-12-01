@@ -2,14 +2,14 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "#": {
-      "item": "botania:terrasteel_ingot"
+    "I": {
+      "tag": "botania:terrasteel_ingots"
     }
   },
   "pattern": [
-    "###",
-    "###",
-    "###"
+    "III",
+    "III",
+    "III"
   ],
   "result": {
     "count": 1,

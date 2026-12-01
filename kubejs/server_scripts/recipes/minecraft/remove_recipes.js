@@ -72,7 +72,15 @@ ServerEvents.recipes(event => {
         "minecraft:smithing_table",
         "botania:terra_plate",
         "naturesaura:gold_fiber",
-        "botania:mana_pylon"
+        "botania:mana_pylon",
+        "ironfurnaces:diamond_furnace",
+        'ironfurnaces:obsidian_furnace', 
+        'ironfurnaces:crystal_furnace', 
+        "ironfurnaces:emerald_furnace",
+        'ironfurnaces:netherite_furnace', 
+        'ironfurnaces:allthemodium_furnace', 
+        'ironfurnaces:vibranium_furnace', 
+        'ironfurnaces:unobtainium_furnace'
     ]
     recipeTypeall.forEach((item) => {
         event.remove({ output: item, type: 'minecraft:crafting_shaped' })
@@ -105,7 +113,9 @@ ServerEvents.recipes(event => {
         "neoecoae:crystal_matrix",
         "botania:glimmering_livingwood",
         "botania:alfheim_portal",
-        "appliedas:lumen_cell_housing"
+        "appliedas:lumen_cell_housing",
+        "minecraft:beacon",
+        "ae2:controller",
         
     ]
     recipeTypeshaped.forEach((item) => {

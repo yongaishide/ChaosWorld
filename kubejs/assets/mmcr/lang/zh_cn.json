@@ -45,8 +45,20 @@
     "item.mmcr.small_assembler_controller": "小型组装机控制器",
     "recipe_pool.mmcr_kubejs.small_assembler": "小型组装机",
 
+    "machine.mmcr_kubejs.small_assembly_factory": "小型装配工厂",
+    "block.mmcr.small_assembly_factory_controller": "小型装配工厂控制器",
+    "item.mmcr.small_assembly_factory_controller": "小型装配工厂控制器",
+    "recipe_pool.mmcr_kubejs.small_assembly_factory": "小型装配工厂",
+
     "machine.mmcr_kubejs.spirit_fire": "灵火",
     "block.mmcr.spirit_fire_controller": "灵火控制器",
     "item.mmcr.spirit_fire_controller": "灵火控制器",
-    "recipe_pool.mmcr_kubejs.spirit_fire": "灵火"
+    "recipe_pool.mmcr_kubejs.spirit_fire": "灵火",
+
+    "info.mmcr_kubejs.recipe_tier": "配方等级：%s 级",
+    "info.mmcr_kubejs.recipe_tier_bonus": "更高等级机器：时间 ×0.5、每t耗能 ×4/级",
+    "tooltip.mmcr_kubejs.machine_tier_1": "机器等级：1 级",
+    "tooltip.mmcr_kubejs.machine_tier_2": "机器等级：2 级",
+    "tooltip.mmcr_kubejs.machine_tier_3": "机器等级：3 级",
+    "tooltip.mmcr_kubejs.machine_tier_rule": "只能运行等级不高于自身的配方；低等级配方：时间 ×0.5、每 tick 耗能 ×4（每差一级）"
 }

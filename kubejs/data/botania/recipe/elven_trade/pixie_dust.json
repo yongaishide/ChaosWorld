@@ -2,11 +2,12 @@
   "type": "botania:elven_trade",
   "ingredients": [
     {
-      "tag": "c:gems/mana_pearl"
+      "item": "botania:mana_pearl"
     }
   ],
   "output": [
     {
+      "count": 1,
       "id": "botania:pixie_dust"
     }
   ]

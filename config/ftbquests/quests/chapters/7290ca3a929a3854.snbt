@@ -100,8 +100,8 @@
 				tag: ""
 				type: "chaosworld_core:ae_resource"
 			}]
-			x: -1.5d
-			y: -1.5d
+			x: -2.5d
+			y: -2.5d
 		}
 		{
 			id: "20D15D71001626FE"
@@ -220,8 +220,8 @@
 				tag: ""
 				type: "chaosworld_core:ae_resource"
 			}]
-			x: 1.5d
-			y: 1.5d
+			x: 2.5d
+			y: 2.5d
 		}
 		{
 			id: "7B076BC0014F9875"
@@ -356,7 +356,7 @@
 				tag: ""
 				type: "chaosworld_core:ae_resource"
 			}]
-			x: -3.0d
+			x: -6.0d
 			y: -6.0d
 		}
 		{
@@ -372,7 +372,7 @@
 				tag: ""
 				type: "chaosworld_core:ae_resource"
 			}]
-			x: -1.0d
+			x: -4.0d
 			y: -6.0d
 		}
 		{
@@ -388,7 +388,7 @@
 				tag: ""
 				type: "chaosworld_core:ae_resource"
 			}]
-			x: 1.0d
+			x: -2.0d
 			y: -6.0d
 		}
 		{
@@ -404,7 +404,55 @@
 				tag: ""
 				type: "chaosworld_core:ae_resource"
 			}]
-			x: 3.0d
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["66239222AC846161"]
+			id: "455B69907F16FB5C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				amount: 1L
+				id: "25763344715766E9"
+				key_type: "ae2:i"
+				match_components: "strict"
+				resource: "thaumaturgetechcompats:thaumium_neutron_compressor"
+				tag: ""
+				type: "chaosworld_core:ae_resource"
+			}]
+			x: 2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["455B69907F16FB5C"]
+			id: "3B882975F0A1F49E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				amount: 1L
+				id: "1AF73CA114170300"
+				key_type: "ae2:i"
+				match_components: "strict"
+				resource: "thaumaturgetechcompats:alchemical_brass_neutron_compressor"
+				tag: ""
+				type: "chaosworld_core:ae_resource"
+			}]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3B882975F0A1F49E"]
+			id: "452FDCFE0F986087"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				amount: 1L
+				id: "700E18771DEC72B7"
+				key_type: "ae2:i"
+				match_components: "strict"
+				resource: "thaumaturgetechcompats:void_metal_neutron_compressor"
+				tag: ""
+				type: "chaosworld_core:ae_resource"
+			}]
+			x: 6.0d
 			y: -6.0d
 		}
 	]

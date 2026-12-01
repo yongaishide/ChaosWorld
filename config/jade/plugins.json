@@ -2,6 +2,17 @@
   "astralsorcery": {
     "lumen": true
   },
+  "thaumaturgetechcompats": {
+    "workbench_chargers": true,
+    "mnemonic_matrices": true,
+    "smelters": true,
+    "tier": true,
+    "flux_storage_core": true,
+    "transducers": true,
+    "block_info": true,
+    "furnaces": true,
+    "stabilizers": true
+  },
   "thaumaturge": {
     "display.everfull_urns": "GOGGLES",
     "display.crystalizers": "GOGGLES",
@@ -355,6 +366,9 @@
   },
   "neovitae": {
     "block_info": true
+  },
+  "appliedagristics": {
+    "bio_crop_identity": true
   },
   "neoecoae": {
     "large_workstation_current_inputs": true,

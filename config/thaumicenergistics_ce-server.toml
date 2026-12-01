@@ -1,7 +1,7 @@
 [terminals]
 	#Hide essentia in ordinary ME terminals. Dedicated Essentia Terminals remain available. Arcane terminals use their own access setting.
 	restrictEssentiaVisibility = false
-	#Allow wired and wireless arcane crafting terminals to display and transfer essentia when an Essentia Access Card is installed. Disabled by default.
+	#Allow wired and wireless arcane crafting terminals to display and transfer essentia when an Essentia Access Card is installed.
 	arcaneEssentiaAccess = false
 
 [patternProviders]
@@ -23,6 +23,8 @@
 	# Default: 10.0
 	# Range: 0.0 ~ 1000000.0
 	aePerEssentia = 10.0
+	#Let a storage bus pull essentia from the container behind it into the network while a crafting job waits for that essentia. AE2 only counts essentia that arrived through the network, so a jar filled by a machine never finishes the job without this.
+	craftPullEnabled = true
 
 [golemBackpack]
 	#Ticks between backpack transfers. 20 ticks equal one second.

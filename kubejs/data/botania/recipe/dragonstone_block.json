@@ -2,14 +2,14 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "#": {
-      "item": "botania:dragonstone"
+    "I": {
+      "tag": "botania:dragonstone_gems"
     }
   },
   "pattern": [
-    "###",
-    "###",
-    "###"
+    "III",
+    "III",
+    "III"
   ],
   "result": {
     "count": 1,

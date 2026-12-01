@@ -22,6 +22,12 @@
 			dependencies: ["44EA7134084E9361"]
 			id: "0F4A002B62832ED9"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "789DA707659C43DF"
+				table_id: 4535602632194753435L
+				type: "random"
+			}]
 			tasks: [
 				{
 					amount: 1L
@@ -49,6 +55,12 @@
 			dependencies: ["70975056077B1395"]
 			id: "44EA7134084E9361"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "03AA8FF47807740A"
+				table_id: 4535602632194753435L
+				type: "random"
+			}]
 			tasks: [
 				{
 					amount: 1L
@@ -81,6 +93,12 @@
 			id: "70975056077B1395"
 			quest_enhance_disable_scroll_paging: false
 			quest_enhance_quest_background: "botania:block/alfheim_portal_swirl"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1E1C614BA7E8D775"
+				table_id: 4535602632194753435L
+				type: "random"
+			}]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{
@@ -99,6 +117,12 @@
 			dependencies: ["12494723DCE12B36"]
 			id: "005C7CC487843492"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "262748B1F2F13295"
+				table_id: 4535602632194753435L
+				type: "random"
+			}]
 			tasks: [{
 				amount: 1L
 				id: "17F3C737C514FC62"
@@ -115,6 +139,12 @@
 			dependencies: ["0DAA6C8ED7B28A93"]
 			id: "6074DDB2B5E924D5"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "48F27905DE1FF4D3"
+				table_id: 4535602632194753435L
+				type: "random"
+			}]
 			tasks: [{
 				amount: 3L
 				id: "5D6A4B69F1F49C1E"
@@ -126,6 +156,47 @@
 			}]
 			x: -2.5d
 			y: 1.0d
+		}
+		{
+			dependencies: ["0F4A002B62832ED9"]
+			id: "1F0185032C7A91E3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "646F47BF61DD3DFB"
+				table_id: 4535602632194753435L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "botania:doppleganger"
+				id: "4963936A60DA0584"
+				type: "kill"
+				value: 1L
+			}]
+			x: -4.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["1F0185032C7A91E3"]
+			id: "4587D4A40684350A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7601A627612DC5B7"
+				table_id: 4535602632194753435L
+				type: "random"
+			}]
+			tasks: [{
+				amount: 1L
+				id: "20ABDF07F839F188"
+				key_type: "ae2:i"
+				match_components: "strict"
+				resource: "botania:gaia_ingot"
+				tag: ""
+				type: "chaosworld_core:ae_resource"
+			}]
+			x: -4.0d
+			y: 8.5d
 		}
 	]
 }

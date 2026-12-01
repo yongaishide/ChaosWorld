@@ -1,0 +1,61 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:and",
+      "values": [
+        {
+          "type": "botania:module_enabled",
+          "module": "sophisticated"
+        },
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "sophisticatedcore"
+        },
+        {
+          "type": "neoforge:or",
+          "values": [
+            {
+              "type": "neoforge:mod_loaded",
+              "modid": "sophisticatedbackpacks"
+            },
+            {
+              "type": "neoforge:mod_loaded",
+              "modid": "sophisticatedstorage"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "tag": "botania:sophisticated_upgrade_bases"
+    },
+    "C": {
+      "item": "minecraft:crafting_table"
+    },
+    "D": {
+      "tag": "botania:mana_diamond_gems"
+    },
+    "K": {
+      "item": "botania:mana_link_upgrade"
+    },
+    "L": {
+      "item": "botania:mana_pile_upgrade"
+    },
+    "R": {
+      "item": "botania:runic_altar"
+    }
+  },
+  "pattern": [
+    "DCD",
+    "LBK",
+    "DRD"
+  ],
+  "result": {
+    "count": 1,
+    "id": "botania:runic_altar_upgrade"
+  }
+}

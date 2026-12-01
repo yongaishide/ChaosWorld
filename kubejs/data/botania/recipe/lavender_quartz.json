@@ -1,32 +1,18 @@
 {
   "type": "minecraft:crafting_shaped",
-  "category": "misc",
+  "category": "building",
+  "group": "botania:quartz_block",
   "key": {
-    "C": [
-      {
-        "item": "minecraft:allium"
-      },
-      {
-        "item": "minecraft:pink_tulip"
-      },
-      {
-        "item": "minecraft:lilac"
-      },
-      {
-        "item": "minecraft:peony"
-      }
-    ],
     "Q": {
-      "item": "minecraft:quartz"
+      "item": "botania:quartz_lavender"
     }
   },
   "pattern": [
-    "QQQ",
-    "QCQ",
-    "QQQ"
+    "QQ",
+    "QQ"
   ],
   "result": {
-    "count": 8,
+    "count": 1,
     "id": "botania:lavender_quartz"
   }
 }

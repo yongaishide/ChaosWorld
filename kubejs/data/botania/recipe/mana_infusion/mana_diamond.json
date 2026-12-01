@@ -1,7 +1,7 @@
 {
   "type": "botania:mana_infusion",
   "input": {
-    "tag": "c:gems/diamond"
+    "item": "minecraft:diamond"
   },
   "mana": 10000,
   "output": {

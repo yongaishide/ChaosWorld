@@ -1,7 +1,7 @@
 {
   "type": "botania:mana_infusion",
   "input": {
-    "tag": "c:storage_blocks/diamond"
+    "item": "minecraft:diamond_block"
   },
   "mana": 90000,
   "output": {

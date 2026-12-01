@@ -1,14 +1,10 @@
 {
   "type": "botania:pure_daisy",
   "input": {
-    "type": "botania:block",
+    "type": "block",
     "block": "minecraft:packed_ice"
   },
   "output": {
-    "type": "botania:state",
-    "state": {
-      "Name": "minecraft:blue_ice"
-    }
-  },
-  "time": 150
+    "name": "minecraft:blue_ice"
+  }
 }

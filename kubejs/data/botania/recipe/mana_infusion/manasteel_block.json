@@ -1,7 +1,7 @@
 {
   "type": "botania:mana_infusion",
   "input": {
-    "tag": "c:storage_blocks/iron"
+    "item": "minecraft:iron_block"
   },
   "mana": 27000,
   "output": {

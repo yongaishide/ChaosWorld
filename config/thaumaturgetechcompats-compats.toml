@@ -151,15 +151,15 @@
 	mekanism_energy_tools_void = true
 	#Higher tiers of the Avaritia Neutron Collector and Neutronium Compressor, with their infusion recipes and research. Needs a game restart.
 	avaritia_machine_tiers = true
-	#Tainted versions of vanilla and Avaritia foods, brewed in the crucible, with their research. Needs a game restart.
+	#Tainted versions of vanilla and Avaritia foods, brewed in the crucible, with their research. The Farmer's Delight foods and knives have their own options. Needs a game restart.
 	tainted_food = true
 	#Edible copies of tools, weapons, ingots, gems, doors and the Goggles of Revealing, crafted with sugar; eating them gives status effects by item class and tier. Needs a game restart.
 	edible_items = true
-	#Tainted Farmers Delight foods or knives, with their crucible and infusion recipes and research. Needs a game restart.
+	#Farmer's Delight: tainted versions of its foods, with their crucible recipes and research. Does not touch the knives. Needs a game restart.
 	tainted_food_farmersdelight = true
-	#Tainted Farmers Delight foods or knives, with their crucible and infusion recipes and research. Needs a game restart.
+	#Farmer's Delight: the Thaumium, Alchemical Brass and Void Metal knives, with their recipes and research. Set to false to remove them completely. Needs a game restart.
 	tainted_knives = true
-	#Tainted Farmers Delight foods or knives, with their crucible and infusion recipes and research. Needs a game restart.
+	#Farmer's Delight: the Flux Knife, with its infusion recipe and research. Set to false to remove it completely. Needs a game restart.
 	tainted_flux_knife = true
 	#Recipes for the Thaumaturge clusters in Mekanism.
 	mekanism = true
@@ -257,6 +257,14 @@
 	hephaestus_smeltery = true
 	#The Thaumcraft solar panels for Solar Flux Reborn. Needs a game restart.
 	solarflux = true
+	#Flux rifts do not break blocks when they die: the blast of the Causality Collapser keeps its force and still pushes and hurts, but the terrain stays intact. Turn it off for the original behaviour.
+	rift_death_no_block_damage = true
+	#The crucible overfills (and leaks flux) only when a single aspect passes the capacity of the node power config (1024 by default) instead of at 100 points in total. Turn it off for the original behaviour.
+	crucible_aspect_capacity = true
+	#Flux rifts do not eat the blocks around them while they appear and grow. Turn it off for the original behaviour.
+	rift_appear_no_block_damage = true
+	#Aspects for the items of this addon that have no recipe Thaumaturge can read: the Avaritia flux jars, furnaces and pillars, the Extremely Primordial Pearl, the Akashic Record, the Thaummotor and the Mekanism clusters and energy tools. Applies when data packs reload.
+	own_item_aspects = true
 
 [industrial_foregoing_addons]
 	#The brass, thaumium and void metal addons for Industrial Foregoing machines. Needs a game restart.

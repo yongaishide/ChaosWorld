@@ -2,11 +2,12 @@
   "type": "botania:elven_trade",
   "ingredients": [
     {
-      "tag": "c:storage_blocks/mana_diamond"
+      "item": "botania:mana_diamond_block"
     }
   ],
   "output": [
     {
+      "count": 1,
       "id": "botania:dragonstone_block"
     }
   ]

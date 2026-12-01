@@ -1,14 +1,12 @@
 {
   "type": "botania:orechid",
-  "cooldown": 100,
   "input": {
-    "type": "botania:block",
+    "type": "block",
     "block": "minecraft:deepslate"
   },
-  "mana": 17500,
   "output": {
-    "type": "botania:block",
+    "type": "block",
     "block": "minecraft:deepslate_iron_ore"
   },
-  "weight": 2513
+  "weight": 250
 }

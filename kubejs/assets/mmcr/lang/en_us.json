@@ -45,8 +45,20 @@
     "item.mmcr.small_assembler_controller": "Small Assembler Controller",
     "recipe_pool.mmcr_kubejs.small_assembler": "Small Assembler",
 
+    "machine.mmcr_kubejs.small_assembly_factory": "Small Assembly Factory",
+    "block.mmcr.small_assembly_factory_controller": "Small Assembly Factory Controller",
+    "item.mmcr.small_assembly_factory_controller": "Small Assembly Factory Controller",
+    "recipe_pool.mmcr_kubejs.small_assembly_factory": "Small Assembly Factory",
+
     "machine.mmcr_kubejs.spirit_fire": "Spirit Fire",
     "block.mmcr.spirit_fire_controller": "Spirit Fire Controller",
     "item.mmcr.spirit_fire_controller": "Spirit Fire Controller",
-    "recipe_pool.mmcr_kubejs.spirit_fire": "Spirit Fire"
+    "recipe_pool.mmcr_kubejs.spirit_fire": "Spirit Fire",
+
+    "info.mmcr_kubejs.recipe_tier": "Recipe tier: %s",
+    "info.mmcr_kubejs.recipe_tier_bonus": "Higher tier: 0.5x time, 4x energy/t per level",
+    "tooltip.mmcr_kubejs.machine_tier_1": "Machine tier: 1",
+    "tooltip.mmcr_kubejs.machine_tier_2": "Machine tier: 2",
+    "tooltip.mmcr_kubejs.machine_tier_3": "Machine tier: 3",
+    "tooltip.mmcr_kubejs.machine_tier_rule": "Runs recipes up to its own tier; lower-tier recipes: 0.5x time, 4x energy per tick (per tier)"
 }

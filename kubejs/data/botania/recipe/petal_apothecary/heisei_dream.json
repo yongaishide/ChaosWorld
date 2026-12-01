@@ -1,5 +1,5 @@
 {
-  "type": "botania:apothecary_default",
+  "type": "botania:petal_apothecary",
   "ingredients": [
     {
       "tag": "botania:petals/magenta"
@@ -17,7 +17,7 @@
       "item": "botania:rune_wrath"
     },
     {
-      "tag": "c:dusts/pixie"
+      "item": "botania:pixie_dust"
     }
   ],
   "output": {

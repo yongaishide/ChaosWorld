@@ -563,6 +563,18 @@ logFoundExploits = false
 			#Determines whether this Recipe Type Mapper is enabled.
 			enabled = true
 
+		#Gives EMC to the results of the arcane workbench, crucible and infusion altar recipes of Thaumaturge from their item ingredients. Aspects, vis and instability add no EMC.
+		[mappers.Crafting-Mapper.Thaumaturge-Tech-Compats-Thaumaturge-recipes]
+			#Determines whether this Recipe Type Mapper is enabled.
+			enabled = true
+
+		#Maps EMC Refinery recipes from Project Expansion.
+		[mappers.Crafting-Mapper.ProjectExpansionRefiningMapper]
+			#Determines whether this Recipe Type Mapper is enabled.
+			enabled = true
+			#Whether the EMC a refining recipe costs is added to the value of what it makes.
+			include_emc_cost = true
+
 	#Set EMC=0 for everything in the c:raw_materials tag.
 	[mappers.Raw-Ore-Blacklist-Mapper]
 		#Determines whether this EMC Mapper is enabled.
@@ -585,6 +597,11 @@ logFoundExploits = false
 
 	#Recipe mapper for custom recipes that don't implement IRecipe
 	[mappers.ProjectEIntegrationRecipeMapper]
+		#Determines whether this EMC Mapper is enabled.
+		enabled = true
+
+	#Removes the EMC of the items in the thaumaturgetechcompats:no_emc tag: creative and unbreakable items and wands and jars that hold a charge or contents.
+	[mappers.Thaumaturge-Tech-Compats-exclusions]
 		#Determines whether this EMC Mapper is enabled.
 		enabled = true
 

@@ -1,0 +1,28 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botania"
+    }
+  ],
+  "type": "botania:terra_plate",
+  "ingredients": [
+    {
+      "item": "ae2ltpp:basic_packaged_core"
+    },
+    {
+      "item": "botania:manasteel_ingot"
+    },
+    {
+      "item": "botania:mana_pearl"
+    },
+    {
+      "tag": "c:gems/mana_diamond"
+    }
+  ],
+  "mana": 100000,
+  "result": {
+    "id": "ae2ltpp:botania_terra_plate_packaged_core",
+    "count": 1
+  }
+}

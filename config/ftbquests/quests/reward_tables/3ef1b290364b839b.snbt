@@ -1,0 +1,87 @@
+{
+	icon: {
+		components: {
+			"minecraft:custom_data": {
+				"botania:elven_unlock": 1b
+			}
+		}
+		id: "botania:lexicon"
+	}
+	id: "3EF1B290364B839B"
+	loot_size: 1
+	order_index: 10
+	rewards: [
+		{
+			count: 6
+			id: "049F8FA2E2D37B3D"
+			item: {
+				count: 1
+				id: "botania:elementium_ingot"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 5
+			id: "3296DA36C15E2183"
+			item: {
+				count: 1
+				id: "botania:black_lotus"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 5
+			id: "37AB840889FC4B54"
+			item: {
+				count: 1
+				id: "botania:blacker_lotus"
+			}
+			weight: 2.0f
+		}
+		{ id: "20DD8627E1C91623", item: { count: 1, id: "mysticalagriculture:elementium_seeds" } }
+		{
+			count: 3
+			id: "4BFB3EADEA9CE842"
+			item: {
+				count: 1
+				id: "botania:terrasteel_ingot"
+			}
+			weight: 2.0f
+		}
+		{ id: "35ED72EC9BA7D076", item: { count: 1, id: "mysticalagriculture:terrasteel_seeds" } }
+		{
+			count: 2
+			id: "3CC7977EB9DFE38A"
+			item: {
+				count: 1
+				id: "botania:gaia_ingot"
+			}
+		}
+		{
+			count: 4
+			id: "6696E828D696E10C"
+			item: {
+				count: 1
+				id: "botania:life_essence"
+			}
+		}
+		{
+			id: "396F764C3444A85C"
+			item: {
+				count: 1
+				id: "mysticalagriculture:gaia_spirit_seeds"
+			}
+			weight: 0.1f
+		}
+		{ id: "532D2FB981BFF4E1", item: { count: 1, id: "botania:gaia_spreader" } }
+		{
+			count: 4
+			id: "2483B457C0BC3838"
+			item: {
+				count: 1
+				id: "botania:pixie_dust"
+			}
+			weight: 3.0f
+		}
+	]
+}

@@ -208,5 +208,21 @@
 			x: 1.5d
 			y: 1.5d
 		}
+		{
+			dependencies: ["4A3F865768C91EC3"]
+			id: "72F10BFB8E576593"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				amount: 1L
+				id: "74A35C4743603AFF"
+				key_type: "ae2:i"
+				match_components: "strict"
+				resource: "ae2omnicells:omni_crafting_unit_block"
+				tag: ""
+				type: "chaosworld_core:ae_resource"
+			}]
+			x: 5.5d
+			y: 5.5d
+		}
 	]
 }

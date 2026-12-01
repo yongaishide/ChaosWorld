@@ -1,5 +1,5 @@
 {
-  "type": "botania:apothecary_default",
+  "type": "botania:petal_apothecary",
   "ingredients": [
     {
       "tag": "botania:petals/cyan"
@@ -26,7 +26,7 @@
       "item": "botania:rune_summer"
     },
     {
-      "tag": "c:dusts/pixie"
+      "item": "botania:pixie_dust"
     }
   ],
   "output": {

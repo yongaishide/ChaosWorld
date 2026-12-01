@@ -3,10 +3,10 @@
   "category": "misc",
   "key": {
     "M": {
-      "tag": "c:ingots/manasteel"
+      "tag": "botania:manasteel_ingots"
     },
     "R": {
-      "tag": "c:storage_blocks/redstone"
+      "item": "minecraft:redstone_block"
     },
     "S": {
       "item": "botania:livingrock"

@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "botania:module_enabled",
+      "module": "creative"
+    }
+  ],
+  "type": "botania:terra_plate",
+  "ingredients": [
+    {
+      "item": "avaritia:enhancement_core"
+    },
+    {
+      "item": "botania:fabulous_pool"
+    },
+    {
+      "item": "ufo:nuclear_star"
+    },
+    {
+      "item": "botania:mana_tablet"
+    },
+    {
+      "item": "appliedbotanicalmachinery:mazarine_ingot_block"
+    },
+    {
+      "item": "appliedbotanicalmachinery:mazarine_ingot_block"
+    },
+    {
+      "item": "appliedbotanicalmachinery:mazarine_ingot_block"
+    },
+    {
+      "item": "appliedbotanicalmachinery:mazarine_ingot_block"
+    }
+  ],
+  "mana": 1000000,
+  "result": {
+    "count": 1,
+    "id": "botania:creative_pool"
+  }
+}

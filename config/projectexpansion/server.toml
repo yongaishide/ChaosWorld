@@ -67,3 +67,63 @@ enableCollectorOptimizations = false
 compactSunBonus = 10
 #Enable determining the sun bonus multiplier via the difference in emc price between the final power flower and the compact sun block, rounded up to the next 10. In normal gameplay this is ~33x, so a 40x multiplier. If either block has no emc value or the multiplier is lower than compactSunBonus, that value will be used instead.
 sunMultiplierPriceCompensation = true
+#The emc added on top of the distance when an alchemical book teleports to another dimension. Books that teleport for free stay free.
+# Default: 10000
+# Range: > 0
+alchemicalBookDimensionCost = 10000
+#Enable the /projectexpansion reloademc command. This is experimental.
+enableReloadEMCCommand = true
+#Reload EMC right after /projecte setemc, removeemc and resetemc instead of asking for /projectexpansion reloademc. This is experimental, like that command.
+reloadEMCAfterCommands = false
+#The emc an extracting side of an EMC Pipe can move each tick without an upgrade.
+# Default: 16
+# Range: 1 ~ 9223372036854775807
+emcPipeRate = 16
+#The emc an extracting side of an EMC Pipe can move each tick with a basic upgrade.
+# Default: 1024
+# Range: 1 ~ 9223372036854775807
+emcPipeRateBasic = 1024
+#The emc an extracting side of an EMC Pipe can move each tick with an improved upgrade.
+# Default: 65536
+# Range: 1 ~ 9223372036854775807
+emcPipeRateImproved = 65536
+#The emc an extracting side of an EMC Pipe can move each tick with an advanced upgrade.
+# Default: 4194304
+# Range: 1 ~ 9223372036854775807
+emcPipeRateAdvanced = 4194304
+#The emc an extracting side of an EMC Pipe can move each tick with an ultimate upgrade. Infinity upgrades are unlimited.
+# Default: 268435456
+# Range: 1 ~ 9223372036854775807
+emcPipeRateUltimate = 268435456
+#The emc a Basic EMC Storage can hold.
+# Default: 1000000
+# Range: 1 ~ 9223372036854775807
+emcStorageCapacityBasic = 1000000
+#The emc an Improved EMC Storage can hold.
+# Default: 100000000
+# Range: 1 ~ 9223372036854775807
+emcStorageCapacityImproved = 100000000
+#The emc an Advanced EMC Storage can hold.
+# Default: 10000000000
+# Range: 1 ~ 9223372036854775807
+emcStorageCapacityAdvanced = 10000000000
+#The emc an Ultimate EMC Storage can hold. Infinity EMC Storage is unlimited.
+# Default: 1000000000000
+# Range: 1 ~ 9223372036854775807
+emcStorageCapacityUltimate = 1000000000000
+#The emc a Basic EMC Storage can send out each tick, shared between its output sides.
+# Default: 1024
+# Range: 1 ~ 9223372036854775807
+emcStorageRateBasic = 1024
+#The emc an Improved EMC Storage can send out each tick, shared between its output sides.
+# Default: 65536
+# Range: 1 ~ 9223372036854775807
+emcStorageRateImproved = 65536
+#The emc an Advanced EMC Storage can send out each tick, shared between its output sides.
+# Default: 4194304
+# Range: 1 ~ 9223372036854775807
+emcStorageRateAdvanced = 4194304
+#The emc an Ultimate EMC Storage can send out each tick, shared between its output sides. Infinity EMC Storage is unlimited.
+# Default: 268435456
+# Range: 1 ~ 9223372036854775807
+emcStorageRateUltimate = 268435456

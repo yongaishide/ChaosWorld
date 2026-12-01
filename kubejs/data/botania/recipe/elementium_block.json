@@ -2,14 +2,14 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "#": {
-      "item": "botania:elementium_ingot"
+    "I": {
+      "tag": "botania:elementium_ingots"
     }
   },
   "pattern": [
-    "###",
-    "###",
-    "###"
+    "III",
+    "III",
+    "III"
   ],
   "result": {
     "count": 1,

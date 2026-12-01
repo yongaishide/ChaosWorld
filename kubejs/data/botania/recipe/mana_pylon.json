@@ -3,13 +3,13 @@
   "category": "misc",
   "key": {
     "D": {
-      "tag": "c:gems/mana_diamond"
+      "tag": "botania:mana_diamond_gems"
     },
     "G": {
-      "tag": "c:ingots/gold"
+      "item": "minecraft:gold_ingot"
     },
     "M": {
-      "tag": "c:ingots/manasteel"
+      "tag": "botania:manasteel_ingots"
     }
   },
   "pattern": [

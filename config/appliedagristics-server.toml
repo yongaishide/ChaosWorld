@@ -1,0 +1,117 @@
+#Basic planter / 基础种植机
+#Restart the world after editing settings. / 修改后请重新进入世界或重启服务器。
+[basicPlanter]
+	#Dry growth cycle in ticks (20 ticks = 1 second).
+	#无水生产周期，单位 tick（20 tick = 1 秒）。
+	# Default: 200
+	# Range: 20 ~ 1200000
+	earlyCycleTicks = 200
+	#Watered cycle in ticks. Provider recipes can have their own cycles.
+	#有水生产周期，单位 tick。兼容配方可使用自己的周期。
+	# Default: 100
+	# Range: 20 ~ 1200000
+	wateredCycleTicks = 100
+	#Water per accelerated harvest in mB.
+	#每次加速收获的耗水量，单位 mB。
+	# Default: 100
+	# Range: 1 ~ 16000
+	waterPerHarvestMb = 100
+
+#ME agricultural array / ME 农业阵列
+#Restart the world after editing settings. / 修改后请重新进入世界或重启服务器。
+[agriculturalArray]
+	#Base harvest cycle in ticks. Datapack and provider recipes can override it.
+	#基础收获周期，单位 tick。数据包和兼容配方可覆盖。
+	# Default: 200
+	# Range: 20 ~ 1200000
+	networkCycleTicks = 200
+	#Base power per occupied seed in AE/t.
+	#每颗正在工作的种子的基础耗电，单位 AE/t。
+	# Default: 4.0
+	# Range: 0.01 ~ 1000000.0
+	aePerCropPerTick = 4.0
+	#Seed capacity per crop with four parallel modules.
+	#四个并行模块时，每种作物可同时工作的种子数量。
+	# Default: 256
+	# Range: 256 ~ 65536
+	maximumParallel = 256
+	#Speed multiplier with four speed modules. Intermediate tiers follow the existing curve.
+	#四个速度模块时的速度倍率，中间档沿用原有曲线。
+	# Default: 256
+	# Range: 256 ~ 65536
+	maximumSpeedMultiplier = 256
+	#Power per fully occupied crop with all upgrades, in AE/t before batch and output limits.
+	#满速满并行时每种作物的耗电，单位 AE/t，实际值受批量和输出限制。
+	# Default: 5000.0
+	# Range: 0.01 ~ 1000000.0
+	fullUpgradeAePerCropPerTick = 5000.0
+	#Extra seed probability when the recipe cannot reproduce. 0 disables it; 1 guarantees it.
+	#配方无法增殖时额外返种的概率。0 为关闭，1 为必定返种。
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	fallbackSeedChance = 0.1
+
+#Storage / 仓储
+#Restart the world after editing settings. / 修改后请重新进入世界或重启服务器。
+[storage]
+	#Maximum items of each seed type per ME Seed Vault. Seed types are unlimited; existing excess can still be withdrawn.
+	#每个 ME 种子仓内每种种子的数量上限。种类不限，旧库存超限仍可取出。
+	# Default: 256
+	# Range: 1 ~ 9223372036854775807
+	meSeedsPerType = 256
+	#Total items per Crop Vault. -1 is unlimited, 0 routes all new harvests to ME. Overflow tries ME first, then Output Ports.
+	#每个作物仓的物品总量上限。-1 为无限，0 时新产物直接尝试进入 ME，网络收不下再走输出口。
+	# Default: -1
+	# Range: -1 ~ 9223372036854775807
+	cropVaultCapacity = -1
+
+#ME processing machines / ME 加工机器
+#Restart the world after editing settings. / 修改后请重新进入世界或重启服务器。
+[meProcessing]
+	#Base ME Infusion Altar cycle in ticks before acceleration cards.
+	#ME 注魔祭坛的基础加工周期，单位 tick，加速卡效果另计。
+	# Default: 100
+	# Range: 20 ~ 1200000
+	altarCycleTicks = 100
+	#Base ME Biological Cultivator cycle in ticks. Each acceleration card doubles speed and working power.
+	#ME 生物培养器的基础周期，单位 tick。每张加速卡使速度和工作耗电翻倍。
+	# Default: 200
+	# Range: 20 ~ 1200000
+	meBioCycleTicks = 200
+	#Base ME Biological Cultivator power in AE/t.
+	#ME 生物培养器的基础耗电，单位 AE/t。
+	# Default: 4.0
+	# Range: 0.01 ~ 1000000.0
+	meBioAePerTick = 4.0
+
+#Biological crops / 生物作物
+#Restart the world after editing settings. / 修改后请重新进入世界或重启服务器。
+[biology]
+	#Additional biological essence outputs, formatted entity_id=item_id,item_id.
+	#追加生物精华产物，格式为实体 ID=物品 ID,物品 ID。
+	bioLootAdditions = []
+	#Species tint overrides, formatted entity_id=RRGGBB,RRGGBB. Empty uses spawn egg colors.
+	#覆盖物种染色，格式为实体 ID=RRGGBB,RRGGBB。留空沿用刷怪蛋配色。
+	bioColors = []
+
+#Harvest performance / 收获性能
+#Restart the world after editing settings. / 修改后请重新进入世界或重启服务器。
+[performance]
+	#Reuse learned average loot yields in ME arrays. Small batches and external harvest callbacks are unaffected.
+	#农业阵列复用学习得到的平均掉落。小批量和外部收获回调沿用原有逻辑。
+	cacheNetworkLoot = true
+	#Fresh samples per update. More samples reduce variation and cost more CPU time.
+	#每次更新的新样本数。越高波动越小，计算开销越大。
+	# Default: 4
+	# Range: 1 ~ 64
+	networkLootSamples = 4
+	#Initial samples shared by matching crops in one dimension. Statistics persist in saves.
+	#同一维度同类作物共享的初始学习样本数，统计随存档保存。
+	# Default: 4096
+	# Range: 64 ~ 65536
+	lootLearningSamples = 4096
+	#Ticks between sample updates after initial learning.
+	#初始学习完成后，两次采样更新之间的间隔，单位 tick。
+	# Default: 200
+	# Range: 20 ~ 12000
+	lootRefreshTicks = 200

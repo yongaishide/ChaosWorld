@@ -1,14 +1,10 @@
 {
   "type": "botania:pure_daisy",
   "input": {
-    "type": "botania:block",
+    "type": "block",
     "block": "botania:blaze_block"
   },
   "output": {
-    "type": "botania:state",
-    "state": {
-      "Name": "minecraft:obsidian"
-    }
-  },
-  "time": 150
+    "name": "minecraft:obsidian"
+  }
 }

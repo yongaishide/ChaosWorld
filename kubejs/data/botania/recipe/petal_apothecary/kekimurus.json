@@ -1,5 +1,5 @@
 {
-  "type": "botania:apothecary_default",
+  "type": "botania:petal_apothecary",
   "ingredients": [
     {
       "tag": "botania:petals/white"
@@ -23,7 +23,7 @@
       "item": "botania:rune_gluttony"
     },
     {
-      "tag": "c:dusts/pixie"
+      "item": "botania:pixie_dust"
     }
   ],
   "output": {

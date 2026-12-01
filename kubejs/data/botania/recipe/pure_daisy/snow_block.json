@@ -1,14 +1,10 @@
 {
   "type": "botania:pure_daisy",
   "input": {
-    "type": "botania:block",
+    "type": "block",
     "block": "minecraft:water"
   },
   "output": {
-    "type": "botania:state",
-    "state": {
-      "Name": "minecraft:snow_block"
-    }
-  },
-  "time": 150
+    "name": "minecraft:snow_block"
+  }
 }

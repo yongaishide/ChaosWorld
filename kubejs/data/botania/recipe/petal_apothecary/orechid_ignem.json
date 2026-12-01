@@ -1,5 +1,5 @@
 {
-  "type": "botania:apothecary_default",
+  "type": "botania:petal_apothecary",
   "ingredients": [
     {
       "tag": "botania:petals/red"
@@ -26,7 +26,7 @@
       "item": "botania:redstone_root"
     },
     {
-      "tag": "c:dusts/pixie"
+      "item": "botania:pixie_dust"
     }
   ],
   "output": {

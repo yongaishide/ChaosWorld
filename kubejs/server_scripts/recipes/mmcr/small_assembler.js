@@ -9,9 +9,10 @@ ServerEvents.recipes(event => {
     const out = (id, count) => ({
         type: 'minecraft:item', io: 'output', stack: { id: id, count: count || 1 }
     })
-    /** 每 tick 消耗的 FE */
-    const power = (fe) => ({
-        type: 'neoforge:energy', io: 'input', fe_per_tick: fe
+    /** 每 tick 消耗的 FE；tier = 配方等级（不写默认 1 级），写进 tags 供机器分级系统读取 */
+    const power = (fe, tier) => ({
+        type: 'neoforge:energy', io: 'input', fe_per_tick: fe,
+        tags: ['mmcr_tier:' + (tier || 1)]
     })
 
     // 能量平板：32 FE/t，200 tick（10 秒）= 一共 640 FE
@@ -21,13 +22,13 @@ ServerEvents.recipes(event => {
         tick_time: 200,
         parallelized: false,
         requirements: [
-            power(32),
+            power(32, 1),
             item('extendedcrafting:redstone_ingot', 4),
             item('mekanism:basic_universal_cable', 6),
             item('immersiveengineering:coil_lv', 2),
             out('mekanism:energy_tablet', 2)
         ]
-    }).id('mmcr_kubejs:small_assembler_energy_tablet')
+    }).id('small_assembler:energy_tablet')
     // 泰拉凝聚板
     event.custom({
         type: 'mmcr:machine_recipe',
@@ -35,7 +36,7 @@ ServerEvents.recipes(event => {
         tick_time: 400,   //400 tick
         parallelized: false,
         requirements: [
-            power(32),    //32 FE/t
+            power(32, 1),    //32 FE/t
             item("actuallyadditions:palis_crystal_block", 3),
             item("botania:mana_quartz", 4),
             item("botania:rune_water", 1),
@@ -45,7 +46,7 @@ ServerEvents.recipes(event => {
             item("botania:rune_mana", 1),
             out("botania:terra_plate", 1)
         ]
-    }).id('mmcr_kubejs:terra_plate_1')
+    }).id('small_assembler:terra_plate_1')
     // 泰拉凝聚板
     event.custom({
         type: 'mmcr:machine_recipe',
@@ -53,12 +54,161 @@ ServerEvents.recipes(event => {
         tick_time: 400,   //400 tick
         parallelized: false,
         requirements: [
-            power(32),    //32 FE/t
+            power(32, 1),    //32 FE/t
             item("actuallyadditions:palis_crystal_block", 3),
             item("botania:mana_quartz", 4),
             item("chaosworld_core:runes_1", 1),
             item("botania:rune_mana", 1),
             out("botania:terra_plate", 1)
         ]
-    }).id('mmcr_kubejs:terra_plate_2')
+    }).id('small_assembler:terra_plate_2')
+    // 钻石熔炉
+    event.custom({
+        type: 'mmcr:machine_recipe',
+        recipe_pool: POOL,
+        tick_time: 400,   //400 tick
+        parallelized: false,
+        requirements: [
+            power(32, 1),    //32 FE/t
+            item("actuallyadditions:diamatine_crystal", 4),
+            item("minecraft:blaze_powder", 4),
+            item("ironfurnaces:gold_furnace", 1),
+            item("chaosworld_core:plate_tech_1", 4),
+            out("ironfurnaces:diamond_furnace", 1)
+        ]
+    }).id('small_assembler:diamond_furnace')
+    // 绿宝石熔炉
+    event.custom({
+        type: 'mmcr:machine_recipe',
+        recipe_pool: POOL,
+        tick_time: 400,   //400 tick
+        parallelized: false,
+        requirements: [
+            power(32, 1),    //32 FE/t
+            item("actuallyadditions:emeradic_crystal", 4),
+            item("enderio:redstone_alloy_ingot", 4),
+            item("ironfurnaces:diamond_furnace", 1),
+            item("chaosworld_core:plate_tech_2", 4),
+            out("ironfurnaces:emerald_furnace", 1)
+        ]
+    }).id('small_assembler:emerald_furnace')
+    // 水晶熔炉
+    event.custom({
+        type: 'mmcr:machine_recipe',
+        recipe_pool: POOL,
+        tick_time: 400,   //400 tick
+        parallelized: false,
+        requirements: [
+            power(32, 1),    //32 FE/t
+            item("ae2cs:purified_certus_quartz_crystal", 4),
+            item("enderio:redstone_alloy_ingot", 4),
+            item("ironfurnaces:diamond_furnace", 1),
+            item("chaosworld_core:plate_tech_2", 4),
+            out("ironfurnaces:crystal_furnace", 1)
+        ]
+    }).id('small_assembler:crystal_furnace')
+    // 黑曜石熔炉
+    event.custom({
+        type: 'mmcr:machine_recipe',
+        recipe_pool: POOL,
+        tick_time: 400,   //400 tick
+        parallelized: false,
+        requirements: [
+            power(32, 1),    //32 FE/t
+            item("minecraft:obsidian", 4),
+            item("minecraft:blaze_rod", 4),
+            item("ironfurnaces:crystal_furnace", 1),
+            item("chaosworld_core:plate_tech_3", 4),
+            out("ironfurnaces:obsidian_furnace", 1)
+        ]
+    }).id('small_assembler:obsidian_furnace_1')
+    // 黑曜石熔炉
+    event.custom({
+        type: 'mmcr:machine_recipe',
+        recipe_pool: POOL,
+        tick_time: 400,   //400 tick
+        parallelized: false,
+        requirements: [
+            power(32, 1),    //32 FE/t
+            item("minecraft:obsidian", 4),
+            item("minecraft:blaze_rod", 4),
+            item("ironfurnaces:emerald_furnace", 1),
+            item("chaosworld_core:plate_tech_3", 4),
+            out("ironfurnaces:obsidian_furnace", 1)
+        ]
+    }).id('small_assembler:obsidian_furnace_2')
+    // 下界合金熔炉
+    event.custom({
+        type: 'mmcr:machine_recipe',
+        recipe_pool: POOL,
+        tick_time: 400,   //400 tick
+        parallelized: false,
+        requirements: [
+            power(32, 1),    //32 FE/t
+            item("minecraft:netherite_ingot", 4),
+            item("powah:crystal_blazing", 4),
+            item("ironfurnaces:obsidian_furnace", 1),
+            item("chaosworld_core:plate_tech_3", 4),
+            out("ironfurnaces:netherite_furnace", 1)
+        ]
+    }).id('small_assembler:netherite_furnace')
+    // ATM熔炉
+    event.custom({
+        type: 'mmcr:machine_recipe',
+        recipe_pool: POOL,
+        tick_time: 400,   //400 tick
+        parallelized: false,
+        requirements: [
+            power(32, 2),    //32 FE/t
+            item("allthemodium:allthemodium_plate", 4),
+            item("rainbowcompound:blazeite_ingot", 4),
+            item("ironfurnaces:netherite_furnace", 1),
+            item("chaosworld_core:plate_tech_4", 4),
+            out("ironfurnaces:allthemodium_furnace", 1)
+        ]
+    }).id('small_assembler:allthemodium_furnace')
+    // 振金熔炉
+    event.custom({
+        type: 'mmcr:machine_recipe',
+        recipe_pool: POOL,
+        tick_time: 400,   //400 tick
+        parallelized: false,
+        requirements: [
+            power(32, 2),    //32 FE/t
+            item("allthemodium:vibranium_plate", 4),
+            item("rainbowcompound:blazeite_ingot", 4),
+            item("ironfurnaces:allthemodium_furnace", 1),
+            item("chaosworld_core:plate_tech_4", 4),
+            out("ironfurnaces:vibranium_furnace", 1)
+        ]
+    }).id('small_assembler:vibranium_furnace')
+    // 难得素熔炉
+    event.custom({
+        type: 'mmcr:machine_recipe',
+        recipe_pool: POOL,
+        tick_time: 400,   //400 tick
+        parallelized: false,
+        requirements: [
+            power(32, 2),    //32 FE/t
+            item("allthemodium:unobtainium_plate", 4),
+            item("rainbowcompound:blazeite_ingot", 4),
+            item("ironfurnaces:vibranium_furnace", 1),
+            item("chaosworld_core:plate_tech_4", 4),
+            out("ironfurnaces:unobtainium_furnace", 1)
+        ]
+    }).id('small_assembler:unobtainium_furnace')
+    // ME控制器
+    event.custom({
+        type: 'mmcr:machine_recipe',
+        recipe_pool: POOL,
+        tick_time: 200,   //200 tick
+        parallelized: false,
+        requirements: [
+            power(128, 2),    //128 FE/t
+            item("data_energistics:data_meteorite_2", 4),
+            item("chaosworld_core:circuit_processor", 3),
+            item("chaosworld_core:ingot_tech_4", 1),
+            out("ae2:controller", 1)
+        ]
+    }).id('small_assembler:ae2_controller')
 })

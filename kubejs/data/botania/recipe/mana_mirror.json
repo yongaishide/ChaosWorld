@@ -3,10 +3,10 @@
   "category": "equipment",
   "key": {
     "I": {
-      "tag": "c:ingots/terrasteel"
+      "tag": "botania:terrasteel_ingots"
     },
     "P": {
-      "tag": "c:gems/mana_pearl"
+      "item": "botania:mana_pearl"
     },
     "R": {
       "item": "botania:livingrock"

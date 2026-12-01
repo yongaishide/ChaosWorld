@@ -594,5 +594,37 @@
 			x: 2.0d
 			y: 0.0d
 		}
+		{
+			dependencies: ["4018C8D5E909098D"]
+			id: "698AB801C6AE190A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				amount: 1L
+				id: "5A6B19830A4EEC78"
+				key_type: "ae2:i"
+				match_components: "strict"
+				resource: "neovitae:bloodstone_brick"
+				tag: ""
+				type: "chaosworld_core:ae_resource"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["698AB801C6AE190A"]
+			id: "510B972152B30B52"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				amount: 1L
+				id: "7BF485F2967FBEAA"
+				key_type: "ae2:i"
+				match_components: "strict"
+				resource: "minecraft:beacon"
+				tag: ""
+				type: "chaosworld_core:ae_resource"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
 	]
 }

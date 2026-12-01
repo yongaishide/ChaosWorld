@@ -1,14 +1,10 @@
 {
   "type": "botania:pure_daisy",
   "input": {
-    "type": "botania:block",
-    "block": "occultism:otherstone"
+    "type": "block",
+    "block": "minecraft:stone"
   },
   "output": {
-    "type": "botania:state",
-    "state": {
-      "Name": "botania:livingrock"
-    }
-  },
-  "time": 150
+    "name": "botania:livingrock"
+  }
 }

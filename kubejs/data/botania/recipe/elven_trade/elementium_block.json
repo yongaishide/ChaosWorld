@@ -2,14 +2,15 @@
   "type": "botania:elven_trade",
   "ingredients": [
     {
-      "tag": "c:storage_blocks/manasteel"
+      "item": "botania:manasteel_block"
     },
     {
-      "tag": "c:storage_blocks/manasteel"
+      "item": "botania:manasteel_block"
     }
   ],
   "output": [
     {
+      "count": 1,
       "id": "botania:elementium_block"
     }
   ]

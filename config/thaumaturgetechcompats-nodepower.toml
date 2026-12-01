@@ -45,6 +45,22 @@
 	# Default: 20
 	# Range: 1 ~ 72000
 	fill_interval = 20
+	#Flux a Flux Jar loses when an empty bucket is used on it to fill a bucket of liquid flux.
+	# Default: 10.0
+	# Range: 0.1 ~ 10000.0
+	bucket_flux = 10.0
+	#Temporary warp given to the players next to a crucible whose leaked flux found no Flux Jar with room. The flux vanishes instead of polluting the aura.
+	# Default: 4
+	# Range: 0 ~ 1000
+	crucible_warp_amount = 4
+	#Blocks around the crucible in which players receive that warp.
+	# Default: 4.0
+	# Range: 1.0 ~ 32.0
+	crucible_warp_radius = 4.0
+	#Points of EACH aspect a crucible holds before it counts as overfilled and starts leaking flux (the original crucible overfills at 100 points in total). Can be switched off with crucible_aspect_capacity in the compats file.
+	# Default: 1024
+	# Range: 1 ~ 62500
+	crucible_aspect_capacity = 1024
 
 [rift]
 	#Chance that a flux rift shrinks by one point for every unit of power taken from it.
