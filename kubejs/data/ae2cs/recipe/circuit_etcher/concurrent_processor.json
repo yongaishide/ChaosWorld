@@ -8,8 +8,8 @@
   "type": "ae2cs:circuit_etcher_recipe_serializer",
   "energy_cost": 57600,
   "input_a": {
-    "count": 9,
-    "tag": "c:storage_blocks/entro"
+    "count": 36,
+    "item": "extendedae:entro_ingot"
   },
   "input_b": {
     "count": 4,

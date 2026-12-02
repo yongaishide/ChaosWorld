@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "C  ",
+    "CC ",
+    "CCC"
+  ],
+  "key": {
+    "C": {
+      "item": "molecularmanipulator:singularity_base_casing"
+    }
+  },
+  "result": {
+    "id": "molecularmanipulator:singularity_base_stairs",
+    "count": 4
+  }
+}

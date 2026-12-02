@@ -12,13 +12,19 @@
   "field_tier": 3,
   "fluid_inputs": [
     {
-      "amount": 3200000,
+      "amount": 320000,
       "ingredient": {
         "fluid": "ufo:transcending_matter"
       }
     },
     {
-      "amount": 5000000,
+      "amount": 320000,
+      "ingredient": {
+        "fluid": "avaritia_integration:void_matter_source"
+      }
+    },
+    {
+      "amount": 500000,
       "ingredient": {
         "fluid": "ufo:raw_star_matter_plasma"
       }
@@ -50,9 +56,9 @@
   "fuel_fluid": "ufo:raw_star_matter_plasma",
   "item_inputs": [
     {
-      "amount": 4096,
+      "amount": 16384,
       "ingredient": {
-        "item": "extendedae:entro_dust"
+        "item": "extendedae:entro_seed"
       }
     },
     {
@@ -77,22 +83,22 @@
     {
       "#": 15000000,
       "#t": "ae2:i",
+      "id": "ae2cs:purified_entro_crystal"
+    },
+    {
+      "#": 15000000,
+      "#t": "ae2:i",
+      "id": "extendedae:entro_ingot"
+    },
+    {
+      "#": 15000000,
+      "#t": "ae2:i",
       "id": "extendedae:concurrent_processor_print"
     },
     {
       "#": 7500000,
       "#t": "ae2:i",
       "id": "extendedae:concurrent_processor"
-    },
-    {
-      "#": 1500000,
-      "#t": "ae2:i",
-      "id": "ae2:singularity"
-    },
-    {
-      "#": 750000,
-      "#t": "ae2:i",
-      "id": "ufo:quantum_anomaly"
     }
   ],
   "simulation_name": "Entro Crystal Synthesis",

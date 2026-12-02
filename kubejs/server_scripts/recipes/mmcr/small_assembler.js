@@ -29,6 +29,20 @@ ServerEvents.recipes(event => {
             out('mekanism:energy_tablet', 2)
         ]
     }).id('small_assembler:energy_tablet')
+    // ME驱动器
+    event.custom({
+        type: 'mmcr:machine_recipe',
+        recipe_pool: POOL,
+        tick_time: 400,
+        parallelized: false,
+        requirements: [
+            power(32, 1),
+            item("chaosworld_core:plate_tech_1", 4),
+            item("enderio:conduit", 6),
+            item("ae2:engineering_processor", 2),
+            out("ae2:drive", 1)
+        ]
+    }).id('small_assembler:drive')
     // 泰拉凝聚板
     event.custom({
         type: 'mmcr:machine_recipe',
@@ -211,4 +225,91 @@ ServerEvents.recipes(event => {
             out("ae2:controller", 1)
         ]
     }).id('small_assembler:ae2_controller')
+    // 存储子系统外壳
+    event.custom({
+        type: 'mmcr:machine_recipe',
+        recipe_pool: POOL,
+        tick_time: 200,   //200 tick
+        parallelized: false,
+        requirements: [
+            power(128, 2),    //128 FE/t
+            item("neoecoae:aluminum_alloy_casing", 1),
+            item("ae2:sky_stone_block", 3),
+            item("ae2omnicells:omni_link_processor", 2),
+            out("neoecoae:storage_casing", 1)
+        ]
+    }).id('small_assembler:storage_casing')
+    // 计算子系统外壳
+    event.custom({
+        type: 'mmcr:machine_recipe',
+        recipe_pool: POOL,
+        tick_time: 200,   //200 tick
+        parallelized: false,
+        requirements: [
+            power(128, 2),    //128 FE/t
+            item("neoecoae:aluminum_alloy_casing", 1),
+            item("ae2:sky_stone_block", 3),
+            item("extendedae:concurrent_processor", 2),
+            out("neoecoae:computation_casing", 1)
+        ]
+    }).id('small_assembler:computation_casing')
+    // 合成子系统外壳
+    event.custom({
+        type: 'mmcr:machine_recipe',
+        recipe_pool: POOL,
+        tick_time: 200,   //200 tick
+        parallelized: false,
+        requirements: [
+            power(128, 2),    //128 FE/t
+            item("neoecoae:black_tungsten_alloy_casing", 1),
+            item("ae2:sky_stone_block", 3),
+            item("ae2omnicells:omni_link_processor", 2),
+            out("neoecoae:crafting_casing", 1)
+        ]
+    }).id('small_assembler:crafting_casing')
+    // ECO-L4可拓展存储子系统主机
+    event.custom({
+        type: 'mmcr:machine_recipe',
+        recipe_pool: POOL,
+        tick_time: 200,   //200 tick
+        parallelized: false,
+        requirements: [
+            power(256, 2),    //128 FE/t
+            item("neoecoae:storage_casing", 4),
+            item("extendedae:ex_drive", 2),
+            item("advanced_ae:quantum_alloy_plate", 2),
+            item("appliedas:astral_processor", 16),
+            out("neoecoae:storage_system_l4", 1)
+        ]
+    }).id('small_assembler:storage_system_l4')
+    // ECO-L4可拓展计算子系统主机
+    event.custom({
+        type: 'mmcr:machine_recipe',
+        recipe_pool: POOL,
+        tick_time: 200,   //200 tick
+        parallelized: false,
+        requirements: [
+            power(256, 2),    //128 FE/t
+            item("neoecoae:computation_casing", 4),
+            item("neoecoae:computation_parallel_core_l4", 2),
+            item("advanced_ae:quantum_alloy_plate", 2),
+            item("appliedas:astral_processor", 16),
+            out("neoecoae:computation_system_l4", 1)
+        ]
+    }).id('small_assembler:computation_system_l4')
+    // ECO-L4可拓展合成子系统主机
+    event.custom({
+        type: 'mmcr:machine_recipe',
+        recipe_pool: POOL,
+        tick_time: 200,   //200 tick
+        parallelized: false,
+        requirements: [
+            power(256, 2),    //128 FE/t
+            item("neoecoae:crafting_casing", 4),
+            item("neoecoae:crafting_parallel_core_l4", 2),
+            item("advanced_ae:quantum_alloy_plate", 2),
+            item("appliedas:astral_processor", 16),
+            out("neoecoae:crafting_system_l4", 1)
+        ]
+    }).id('small_assembler:crafting_system_l4')
 })

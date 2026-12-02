@@ -57,4 +57,16 @@ ServerEvents.recipes(event => {
         ],
         output: { id: 'mmcr:modularium', count: 4 }
     }).id('kubejs:alloy_smelting/modularium')
+    // ---- 铝合金锭 ----
+    event.custom({
+        type: 'enderio:alloy_smelting',
+        energy: 3200,
+        experience: 0.3,
+        inputs: [
+            { item: "alltheores:aluminum_ingot", count: 2 },
+            { item: "nuclearcraftneohaul:magnesium_ingot", count: 1 },
+            { item: "enderio:redstone_alloy_ingot", count: 2 }
+        ],
+        output: { id: "neoecoae:aluminum_alloy_ingot", count: 5 }
+    }).id('kubejs:alloy_smelting/aluminum_alloy_ingot')
 })

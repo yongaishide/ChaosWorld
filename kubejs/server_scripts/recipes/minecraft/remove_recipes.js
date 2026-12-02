@@ -80,7 +80,11 @@ ServerEvents.recipes(event => {
         'ironfurnaces:netherite_furnace', 
         'ironfurnaces:allthemodium_furnace', 
         'ironfurnaces:vibranium_furnace', 
-        'ironfurnaces:unobtainium_furnace'
+        'ironfurnaces:unobtainium_furnace',
+        "ae2:drive",
+        "neoecoae:storage_casing",
+        "neoecoae:crafting_casing",
+        "neoecoae:computation_casing"
     ]
     recipeTypeall.forEach((item) => {
         event.remove({ output: item, type: 'minecraft:crafting_shaped' })

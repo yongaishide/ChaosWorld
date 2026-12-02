@@ -1,0 +1,359 @@
+{
+  "type": "molecularmanipulator:matter_research",
+  "title": "research.molecularmanipulator.ae_foundation",
+  "prerequisites": [],
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "ae2:inscriber"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "ae2:charger"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "ae2:certus_quartz_crystal"
+      },
+      "count": 256
+    },
+    {
+      "ingredient": {
+        "item": "ae2:fluix_crystal"
+      },
+      "count": 128
+    },
+    {
+      "ingredient": {
+        "item": "ae2:logic_processor"
+      },
+      "count": 64
+    },
+    {
+      "ingredient": {
+        "item": "ae2:calculation_processor"
+      },
+      "count": 64
+    },
+    {
+      "ingredient": {
+        "item": "ae2:engineering_processor"
+      },
+      "count": 64
+    }
+  ],
+  "duration": 600,
+  "ae_per_tick": 256,
+  "unlocks": [
+    "molecularmanipulator:matter_fabrication_pattern_assembly",
+    "molecularmanipulator:molecular_auto_crafter",
+    "molecularmanipulator:fabrication/ae/charged_certus",
+    "molecularmanipulator:fabrication/ae/fluix",
+    "molecularmanipulator:fabrication/ae/certus_dust",
+    "molecularmanipulator:fabrication/ae/silicon",
+    "molecularmanipulator:fabrication/ae/logic_processor",
+    "molecularmanipulator:fabrication/ae/calculation_processor",
+    "molecularmanipulator:fabrication/ae/engineering_processor"
+  ],
+  "required_mods": [],
+  "sort_order": 0,
+  "stage": 1,
+  "depths": [
+    {
+      "material_multiplier": 1,
+      "parallel": 1
+    },
+    {
+      "material_multiplier": 2,
+      "parallel": 256,
+      "ingredients": [
+        {
+          "ingredient": {
+            "item": "ae2:certus_quartz_crystal"
+          },
+          "count": 512
+        },
+        {
+          "ingredient": {
+            "item": "ae2:fluix_crystal"
+          },
+          "count": 256
+        },
+        {
+          "ingredient": {
+            "item": "ae2:logic_processor"
+          },
+          "count": 128
+        },
+        {
+          "ingredient": {
+            "item": "ae2:calculation_processor"
+          },
+          "count": 128
+        },
+        {
+          "ingredient": {
+            "item": "ae2:engineering_processor"
+          },
+          "count": 128
+        }
+      ]
+    },
+    {
+      "material_multiplier": 4,
+      "parallel": 65536,
+      "ingredients": [
+        {
+          "ingredient": {
+            "item": "ae2:certus_quartz_crystal"
+          },
+          "count": 1024
+        },
+        {
+          "ingredient": {
+            "item": "ae2:fluix_crystal"
+          },
+          "count": 512
+        },
+        {
+          "ingredient": {
+            "item": "ae2:logic_processor"
+          },
+          "count": 256
+        },
+        {
+          "ingredient": {
+            "item": "ae2:calculation_processor"
+          },
+          "count": 256
+        },
+        {
+          "ingredient": {
+            "item": "ae2:engineering_processor"
+          },
+          "count": 256
+        }
+      ]
+    },
+    {
+      "material_multiplier": 8,
+      "parallel": 16777216,
+      "ingredients": [
+        {
+          "ingredient": {
+            "item": "ae2:certus_quartz_crystal"
+          },
+          "count": 2048
+        },
+        {
+          "ingredient": {
+            "item": "ae2:fluix_crystal"
+          },
+          "count": 1024
+        },
+        {
+          "ingredient": {
+            "item": "ae2:logic_processor"
+          },
+          "count": 512
+        },
+        {
+          "ingredient": {
+            "item": "ae2:calculation_processor"
+          },
+          "count": 512
+        },
+        {
+          "ingredient": {
+            "item": "ae2:engineering_processor"
+          },
+          "count": 512
+        }
+      ]
+    },
+    {
+      "material_multiplier": 16,
+      "parallel": 4294967296,
+      "ingredients": [
+        {
+          "ingredient": {
+            "item": "ae2:certus_quartz_crystal"
+          },
+          "count": 4096
+        },
+        {
+          "ingredient": {
+            "item": "ae2:fluix_crystal"
+          },
+          "count": 2048
+        },
+        {
+          "ingredient": {
+            "item": "ae2:logic_processor"
+          },
+          "count": 1024
+        },
+        {
+          "ingredient": {
+            "item": "ae2:calculation_processor"
+          },
+          "count": 1024
+        },
+        {
+          "ingredient": {
+            "item": "ae2:engineering_processor"
+          },
+          "count": 1024
+        }
+      ]
+    },
+    {
+      "material_multiplier": 32,
+      "parallel": 1099511627776,
+      "ingredients": [
+        {
+          "ingredient": {
+            "item": "ae2:certus_quartz_crystal"
+          },
+          "count": 8192
+        },
+        {
+          "ingredient": {
+            "item": "ae2:fluix_crystal"
+          },
+          "count": 4096
+        },
+        {
+          "ingredient": {
+            "item": "ae2:logic_processor"
+          },
+          "count": 2048
+        },
+        {
+          "ingredient": {
+            "item": "ae2:calculation_processor"
+          },
+          "count": 2048
+        },
+        {
+          "ingredient": {
+            "item": "ae2:engineering_processor"
+          },
+          "count": 2048
+        }
+      ]
+    },
+    {
+      "material_multiplier": 64,
+      "parallel": 281474976710656,
+      "ingredients": [
+        {
+          "ingredient": {
+            "item": "ae2:certus_quartz_crystal"
+          },
+          "count": 16384
+        },
+        {
+          "ingredient": {
+            "item": "ae2:fluix_crystal"
+          },
+          "count": 8192
+        },
+        {
+          "ingredient": {
+            "item": "ae2:logic_processor"
+          },
+          "count": 4096
+        },
+        {
+          "ingredient": {
+            "item": "ae2:calculation_processor"
+          },
+          "count": 4096
+        },
+        {
+          "ingredient": {
+            "item": "ae2:engineering_processor"
+          },
+          "count": 4096
+        }
+      ]
+    },
+    {
+      "material_multiplier": 128,
+      "parallel": 72057594037927936,
+      "ingredients": [
+        {
+          "ingredient": {
+            "item": "ae2:certus_quartz_crystal"
+          },
+          "count": 32768
+        },
+        {
+          "ingredient": {
+            "item": "ae2:fluix_crystal"
+          },
+          "count": 16384
+        },
+        {
+          "ingredient": {
+            "item": "ae2:logic_processor"
+          },
+          "count": 8192
+        },
+        {
+          "ingredient": {
+            "item": "ae2:calculation_processor"
+          },
+          "count": 8192
+        },
+        {
+          "ingredient": {
+            "item": "ae2:engineering_processor"
+          },
+          "count": 8192
+        }
+      ]
+    },
+    {
+      "material_multiplier": 256,
+      "parallel": 9223372036854775807,
+      "ingredients": [
+        {
+          "ingredient": {
+            "item": "ae2:certus_quartz_crystal"
+          },
+          "count": 65536
+        },
+        {
+          "ingredient": {
+            "item": "ae2:fluix_crystal"
+          },
+          "count": 32768
+        },
+        {
+          "ingredient": {
+            "item": "ae2:logic_processor"
+          },
+          "count": 16384
+        },
+        {
+          "ingredient": {
+            "item": "ae2:calculation_processor"
+          },
+          "count": 16384
+        },
+        {
+          "ingredient": {
+            "item": "ae2:engineering_processor"
+          },
+          "count": 16384
+        }
+      ]
+    }
+  ]
+}

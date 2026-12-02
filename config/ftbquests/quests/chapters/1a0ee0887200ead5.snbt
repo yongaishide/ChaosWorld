@@ -52,8 +52,8 @@
 				item: { count: 1, id: "ae2:controller" }
 				type: "item"
 			}]
-			x: 3.5d
-			y: 3.5d
+			x: 2.5d
+			y: 2.5d
 		}
 		{
 			dependencies: [
@@ -91,8 +91,8 @@
 				item: { count: 1, id: "ae2omnicells:omni_cell_component_1k" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 7.5d
+			x: 3.5d
+			y: 5.5d
 		}
 		{
 			dependencies: ["37E540513A2057D6"]
@@ -109,8 +109,8 @@
 				item: { count: 1, id: "ae2omnicells:omni_cell_1k" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 9.5d
+			x: 2.0d
+			y: 7.5d
 		}
 		{
 			dependencies: ["37E540513A2057D6"]
@@ -127,8 +127,8 @@
 				item: { count: 1, id: "ae2omnicells:omni_crafting_storage_1k_block" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 9.5d
+			x: 5.0d
+			y: 7.5d
 		}
 		{
 			dependencies: [
@@ -147,7 +147,7 @@
 				type: "chaosworld_core:ae_resource"
 			}]
 			x: 3.5d
-			y: 5.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["2CA35A8079103A6D"]
@@ -205,24 +205,152 @@
 					type: "chaosworld_core:ae_resource"
 				}
 			]
+			x: -2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2AFC51C204AAE490"]
+			id: "4F20EAEC81946E7D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				amount: 1L
+				id: "42FF66E3B205BBC3"
+				key_type: "ae2:i"
+				match_components: "strict"
+				resource: "extendedae:entro_crystal"
+				tag: ""
+				type: "chaosworld_core:ae_resource"
+			}]
+			x: -0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4F20EAEC81946E7D"]
+			id: "39DB5A413F203BBF"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				amount: 1L
+				id: "3CE5E0B203C4675D"
+				key_type: "ae2:i"
+				match_components: "strict"
+				resource: "extendedae:entro_ingot"
+				tag: ""
+				type: "chaosworld_core:ae_resource"
+			}]
 			x: 1.5d
 			y: 1.5d
 		}
 		{
 			dependencies: ["4A3F865768C91EC3"]
-			id: "72F10BFB8E576593"
+			id: "26FEF83F901B11CE"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				amount: 1L
-				id: "74A35C4743603AFF"
+				id: "47647CC262CB79DC"
 				key_type: "ae2:i"
 				match_components: "strict"
-				resource: "ae2omnicells:omni_crafting_unit_block"
+				resource: "neoecoae:storage_casing"
+				tag: ""
+				type: "chaosworld_core:ae_resource"
+			}]
+			x: 5.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["26FEF83F901B11CE"]
+			id: "470D46B2C49C4634"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				amount: 1L
+				id: "42F959387D7800F9"
+				key_type: "ae2:i"
+				match_components: "strict"
+				resource: "neoecoae:storage_system_l4"
+				tag: ""
+				type: "chaosworld_core:ae_resource"
+			}]
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5F4DE6FFBC090D64"]
+			id: "77D0B4DD4D6EDF43"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				amount: 1L
+				id: "2345859AE7B153BB"
+				key_type: "ae2:i"
+				match_components: "strict"
+				resource: "neoecoae:crafting_system_l4"
+				tag: ""
+				type: "chaosworld_core:ae_resource"
+			}]
+			x: 7.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["4A3F865768C91EC3"]
+			id: "5F4DE6FFBC090D64"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				amount: 1L
+				id: "36F8D7D3D1414C84"
+				key_type: "ae2:i"
+				match_components: "strict"
+				resource: "neoecoae:crafting_casing"
 				tag: ""
 				type: "chaosworld_core:ae_resource"
 			}]
 			x: 5.5d
 			y: 5.5d
+		}
+		{
+			dependencies: ["5BEB6400B1065C05"]
+			id: "4B52C7CB149D40A6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				amount: 1L
+				id: "370699D29623053A"
+				key_type: "ae2:i"
+				match_components: "strict"
+				resource: "neoecoae:computation_casing"
+				tag: ""
+				type: "chaosworld_core:ae_resource"
+			}]
+			x: 5.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4B52C7CB149D40A6"]
+			id: "15FA7441DD10E4DF"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				amount: 1L
+				id: "2DA2286F7EA1F305"
+				key_type: "ae2:i"
+				match_components: "strict"
+				resource: "neoecoae:computation_system_l4"
+				tag: ""
+				type: "chaosworld_core:ae_resource"
+			}]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["39DB5A413F203BBF"]
+			id: "5BEB6400B1065C05"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				amount: 1L
+				id: "6A0B1C28EE348BB7"
+				key_type: "ae2:i"
+				match_components: "strict"
+				resource: "extendedae:concurrent_processor"
+				tag: ""
+				type: "chaosworld_core:ae_resource"
+			}]
+			x: 3.5d
+			y: 1.5d
 		}
 	]
 }

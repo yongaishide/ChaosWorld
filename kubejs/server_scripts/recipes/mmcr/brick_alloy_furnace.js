@@ -73,4 +73,11 @@ ServerEvents.recipes(event => {
         item("minecraft:gold_ingot", 1),
         out("enderio:energetic_alloy_ingot", 2)
     ])
+    // ---- 铝合金锭 ----
+    recipe('aluminum_alloy', 200, [
+        item("alltheores:aluminum_ingot", 2),
+        item("nuclearcraftneohaul:magnesium_ingot", 1),
+        item("enderio:redstone_alloy_ingot", 2),
+        out("neoecoae:aluminum_alloy_ingot", 5)
+    ])
 })

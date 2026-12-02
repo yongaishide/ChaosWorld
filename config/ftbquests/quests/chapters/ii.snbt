@@ -862,5 +862,37 @@
 			x: 19.0d
 			y: -3.0d
 		}
+		{
+			dependencies: ["3970B1ED264E6A14"]
+			id: "50478BDB7F1639BF"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				amount: 1L
+				id: "5685E5E770081BD0"
+				key_type: "ae2:i"
+				match_components: "strict"
+				resource: "neoecoae:aluminum_alloy_casing"
+				tag: ""
+				type: "chaosworld_core:ae_resource"
+			}]
+			x: 5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["50478BDB7F1639BF"]
+			id: "1617554F05AAFEC4"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				amount: 1L
+				id: "3198758A0C3A0F1B"
+				key_type: "ae2:i"
+				match_components: "strict"
+				resource: "neoecoae:storage_casing"
+				tag: ""
+				type: "chaosworld_core:ae_resource"
+			}]
+			x: 7.0d
+			y: -5.0d
+		}
 	]
 }
